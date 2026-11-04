@@ -1,0 +1,11 @@
+{
+  "n_rows": 3746,
+  "roc_auc_train": 0.9941318327974278,
+  "pr_auc_train": 0.9944271054936019,
+  "f1_at_cv_thr": 0.956960680127524,
+  "acc_at_cv_thr": 0.9567538707955152,
+  "cv_threshold_mean": 0.4946575125058493,
+  "final_model_calibrated": true,
+  "used_early_stopping": false,
+  "early_stopping_rounds": null
+}
